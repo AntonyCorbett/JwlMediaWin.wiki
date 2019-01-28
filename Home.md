@@ -1,4 +1,6 @@
-This page provides brief instructions on using the JwlMediaWin software on your Windows 10 PC at the Kingdom Hall. The tool performs a single, simple function - ensuring that the JW Library media window is not "lost" when using other applications to render media on the same monitor! The software is applicable to the Windows version of JW Library available in January 2019, and it may not be compatible with future editions. I don't believe the use of JwlMediaWin contravenes the JW Library terms and conditions of use, but please decide for yourself on this matter.
+This page provides brief instructions on using the JwlMediaWin software on your Windows 10 PC at the Kingdom Hall. The tool performs a single, simple function - ensuring that the JW Library media window is not "lost" when using other applications to render media on the same monitor! 
+
+The software is applicable to the Windows version of JW Library available in January 2019, and there is no guarantee that it will be compatible with future editions (although I will attempt to keep the application up-to-date). I don't believe the use of JwlMediaWin contravenes the JW Library terms and conditions of use, but please decide for yourself on this matter.
 
 # Installation
 
