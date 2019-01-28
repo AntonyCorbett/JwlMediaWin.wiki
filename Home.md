@@ -14,7 +14,7 @@ Please also see this note about [[Malware]].
 
 **Enable Fix - JW Library Sign Language**  - enables the fix for JW Library Sign Language.
 
-**Keep on Top** - The media window is always on top, but allows other applications to override it if they too can be "on top" (default setting).
+**Keep on Top** - The media window is always on top, but allows other applications to override it if they too can be "on top" (default setting). Note that if you use VLC for media playback you should either turn this setting off or change VLC settings so that it is "Always on top".
 
 **Stop JWL Media Fix** - unloads the application. It will be reloaded when you next log on.
 
