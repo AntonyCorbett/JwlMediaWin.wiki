@@ -10,11 +10,11 @@ Please also see this note about [[Malware]].
 
 # Settings
 
-**Enable Fix - JW Library** - enables the fix for JW Library.
+**Enable Fix - JW Library** - enables the fix for JW Library (default setting).
 
 **Enable Fix - JW Library Sign Language**  - enables the fix for JW Library Sign Language.
 
-**Keep on Top** - The media window is always on top (but allows other applications to override it if they too can be "on top").
+**Keep on Top** - The media window is always on top, but allows other applications to override it if they too can be "on top" (default setting).
 
 **Stop JWL Media Fix** - unloads the application. It will be reloaded when you next log on.
 
